@@ -125,7 +125,7 @@ export default function Home() {
           <div className="hero-kicker hero-anim"><span className="bracket">[</span> iOS DEVELOPER IN THE MAKING <span className="bracket">]</span></div>
           <h1 className="hero-title hero-anim" id="hero-title">I build<br/><em>what’s next<span className="dot">.</span></em></h1>
           <p className="hero-description hero-anim">Hey, I’m <strong>Dashin Sanjana</strong> — a software engineer and aspiring iOS developer crafting thoughtful digital experiences with <span>Swift, SwiftUI and SwiftData.</span></p>
-          <div className="hero-actions hero-anim"><a className="button button-primary" href="#work">Explore my work <ArrowDownRight size={18}/></a><a className="button button-ghost" href="/Dashin%20sanjana%20updated%20cv.pdf.pdf" download>Download CV <Download size={17}/></a></div>
+          <div className="hero-actions hero-anim"><a className="button button-primary" href="#work">Explore my work <ArrowDownRight size={18}/></a><a className="button button-ghost" href="/My%20cv.pdf" download>Download CV <Download size={17}/></a></div>
           <div className="hero-foot hero-anim"><span><span className="line"/><strong>SWIFT / SWIFTUI</strong><small>Native iOS focus</small></span><span><span className="line"/><strong>FULL-STACK</strong><small>Production perspective</small></span></div>
         </div>
         <div className="hero-art hero-anim">
